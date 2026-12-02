@@ -15,9 +15,9 @@ jobs:
 
       - name: Extract project.zip
         run: |
-          unzip -o project.zip -d .
-          rm -f project.zip
-          rm -f .github/workflows/unpack.yml
+         unzip -o project_fixed.zip -d .
+          rm -f project_fixed.zip
+           rm -f .github/workflows/unpack.yml
 
       - name: Commit extracted files
         run: |
